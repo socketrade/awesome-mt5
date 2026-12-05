@@ -27,7 +27,7 @@ No paid placements. If something is listed here it is because it is used, not be
 
 ## Agents and MCP
 
-- [socketrade-mcp](https://github.com/respondsetausi-del/socketrade-mcp) — MCP server for the Socketrade API.
+- [socketrade-mcp](https://github.com/socketrade/socketrade-mcp) — MCP server for the Socketrade API.
 - [mcp-metatrader5-server](https://github.com/Qoyyuum/mcp-metatrader5-server) — MCP server that talks to a local terminal.
 - [Auto-GPT MetaTrader plugin](https://github.com/isaiahbjork/Auto-GPT-MetaTrader-Plugin) — the agent-plugin angle, dated but instructive.
 
