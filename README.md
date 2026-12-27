@@ -14,6 +14,7 @@ Every entry earns its place by being used. No paid placements, no affiliate link
 
 - [Socketrade](https://www.socketrade.com) — hosted MT5 API. REST and WebSocket: positions, history, prices, market orders. No terminal per account. Free demo seat. ([MCP server](https://github.com/socketrade/socketrade-mcp), [Python client](https://github.com/socketrade/socketrade-python))
 - [MetaApi](https://metaapi.cloud) — hosted MT5 and MT4 API, terminal per account behind their service.
+- [TradeCopierAPI](https://tradecopierapi.com) — hosted MT5 and MT4 API for copying trades between accounts, one event per copy with its reason. Test mode on sample accounts is open, live accounts open in small groups. ([Python and Node clients](https://github.com/iamkazi2050/tradecopierapi-sdk))
 - [mt5linux](https://github.com/lucas-campagna/mt5linux) — run the official Python package on Linux by talking to a Windows terminal.
 - [mt5-docker-api](https://github.com/jefrnc/mt5-docker-api) — MT5 in Docker with REST and WebSocket.
 - [mt5-httpapi](https://github.com/psyb0t/mt5-httpapi) — MT5 over REST and MCP from a Windows VM.
